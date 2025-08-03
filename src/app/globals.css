@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 235 33% 15%; /* Darker Indigo */
+    --foreground: 235 15% 95%;
+    --card: 235 30% 20%;
+    --card-foreground: 235 15% 95%;
+    --popover: 235 30% 20%;
+    --popover-foreground: 235 15% 95%;
+    --primary: 265 80% 65%; /* Vibrant Purple */
+    --primary-foreground: 265 80% 98%;
+    --secondary: 261 44% 63%;
+    --secondary-foreground: 261 44% 98%;
+    --muted: 235 30% 30%;
+    --muted-foreground: 235 15% 65%;
+    --accent: 265 80% 65%; /* Vibrant Purple */
+    --accent-foreground: 265 80% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 235 30% 30%;
+    --input: 235 30% 30%;
+    --ring: 265 80% 65%;
+    --radius: 0.8rem;
+  }
+
+  .dark {
+    --background: 235 33% 15%; /* Darker Indigo */
+    --foreground: 235 15% 95%;
+    --card: 235 30% 20%;
+    --card-foreground: 235 15% 95%;
+    --popover: 235 30% 20%;
+    --popover-foreground: 235 15% 95%;
+    --primary: 265 80% 65%; /* Vibrant Purple */
+    --primary-foreground: 265 80% 98%;
+    --secondary: 261 44% 63%;
+    --secondary-foreground: 261 44% 98%;
+    --muted: 235 30% 30%;
+    --muted-foreground: 235 15% 65%;
+    --accent: 265 80% 65%; /* Vibrant Purple */
+    --accent-foreground: 265 80% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 235 30% 30%;
+    --input: 235 30% 30%;
+    --ring: 265 80% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html, body {
+  background: linear-gradient(135deg, hsl(235, 33%, 10%), hsl(265, 40%, 25%));
+}
